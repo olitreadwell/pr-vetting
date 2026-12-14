@@ -58,7 +58,7 @@
     "better-auth": "1.7.28",
     "better-sqlite3": "13.2.0",
     "drizzle-orm": "0.45.4",
-    "lucide-react": "1.89.0",
+    "lucide-react": "1.90.0",
     "next": "16.5.1",
     "nodemailer": "10.6.6",
     "pino": "10.4.0",
